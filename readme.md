@@ -220,4 +220,4 @@ Do not commit `.env` files, API keys, credentials, private network inventories, 
 
 ## Project status
 
-NETCOOP AI is under active development. The core ingestion, specialist-agent, correlation, recommendation, report, LangGraph, FastAPI, and initial MCP components have been implemented. Integration, expanded MCP tools, deeper agent collaboration, evaluation, and documentation are ongoing.
+NETCOOP AI is under active development. The core ingestion, specialist-agent, correlation, recommendation, report, LangGraph, FastAPI, and initial MCP components have been implemented. Integration, expanded MCP tools, deeper agent collaboration, evaluation and documentation are ongoing.
